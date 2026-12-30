@@ -1,0 +1,18 @@
+NEXO CHAT — Source code (version 2)
+====================================
+This archive contains the published application's tracked source files,
+including text chat, media uploads, profile photos, customization, presence
+and audio-call signaling.
+
+Requirements: Node.js 22.13+ and a compatible Cloudflare Worker runtime with
+D1 database (DB) and R2 bucket (BUCKET). See README.md for the starter's
+install, build and local database migration instructions.
+
+Configure CHAT_PASSWORD and CHAT_SIGNING_SECRET as private runtime secrets.
+For local development, use your own development secret configuration. Neither
+live passwords nor private messages or media are contained in this ZIP.
+Apply all SQL migrations in drizzle/ in order before running against an empty
+database. This is source code, not an Android APK or a standalone HTML app.
+The hosted deployment already runs separately; local copies do not use its
+live database. Calls require microphone permissions and may not connect on
+some networks because there is no TURN relay. Chats are not end-to-end encrypted.
